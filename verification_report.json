@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "files_verified": 42,
+  "windows": 71,
+  "raw_frames": 134071,
+  "retained_frames": 34640,
+  "leg_estimates": 84,
+  "combined_estimates": 84,
+  "low_overlap_pairs": 2,
+  "checks": [
+    "original output hashes",
+    "window counts and stride/cap arithmetic",
+    "subset frame budgets",
+    "full endpoint matrix and reported error consistency",
+    "MBAR overlap matrices and flags",
+    "cycle signs, uncertainty propagation, reference errors and final summary"
+  ],
+  "scope": "Exported-output consistency audit only; no independent estimator refit, simulation rerun or source XVG hash re-verification."
+}

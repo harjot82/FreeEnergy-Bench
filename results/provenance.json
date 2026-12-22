@@ -1,0 +1,456 @@
+{
+  "status": "COMPLETE",
+  "sources": [
+    {
+      "leg": "benzene_coul",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 107570,
+      "sha256": "045f80a80dfa9d2f59ec1ba9b72256b7213f1b6f16abd2a1168c3a7b746c09b9"
+    },
+    {
+      "leg": "benzene_coul",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 111382,
+      "sha256": "f4d7a1f7f1eedca154e2f8242968c9aecf6bc60c14b1506db74ea0048e74020b"
+    },
+    {
+      "leg": "benzene_coul",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 109041,
+      "sha256": "ad2f4a2128b6269a5953047331b7bc32be0968513f50040fae2334a0c07c741d"
+    },
+    {
+      "leg": "benzene_coul",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 114158,
+      "sha256": "ec829002d4a6ab3070fe763ffbe865a56b9a5ccbfc3fb53ab38b48d26d9f1233"
+    },
+    {
+      "leg": "benzene_coul",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 111637,
+      "sha256": "6c53edfcce30f8a45bb240eef1b3502b51e3e0df7fa01d8dfeac384dc34aade5"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 300346,
+      "sha256": "cb22fc8f51ceb50fdbb0b4a11d51503e529a134fffd2195bdb072dc0998011bb"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 302293,
+      "sha256": "10a0fa2ac38ed55d7b49135b23256f7b20371ce65f4f9f532d82415797ec1862"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 303715,
+      "sha256": "5cac53c8bbb14b9ee3c1d4a0d2b101001c615a3ac74c1fc396c59205ad4fdb6b"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 304997,
+      "sha256": "f08b1341188c5df3dd6e1a2907d6f75f46769dad5e58b11ab834af89b4d5d899"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 308231,
+      "sha256": "eabb0feb248896d3c43dba86032ac5a9066d956bd03984319eedf0d734dc7072"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 314212,
+      "sha256": "7c13015986a6a1c8946ca0b3e5d8a12342b1f81bc742c1b738095dbcbfb6a36e"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 322607,
+      "sha256": "3a6d91115e74cc260b751e62185534d2d7c3a5eff67fa08b7bd4b494f667e162"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 331256,
+      "sha256": "ad2ce5041e92b9a775f8663b771d968f90f2180a4710e3288b6a5596b7b45dc2"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 336865,
+      "sha256": "d748a4518cd3fe6ccffa1b741ae075b35b51dc27aa361b0e5e62f8f9c48ed4b6"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 337493,
+      "sha256": "3b6aac971fecffbdad616463156aee5834db748e60a28aea1866d1682e3ec0ef"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 326674,
+      "sha256": "89f5e56d4a32244000e23eae3c148cdbc16a49517944c86003de354ec0ebea14"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 337335,
+      "sha256": "0e46c03e73ab13d2cfc481128b8aee77bcfc3942a8ae9ffc4c87659056722c89"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 335720,
+      "sha256": "32f0684fbbcd331d7d3a2bb49f1dca1d54942524176bcfc0216f1a38780cb3bc"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 336993,
+      "sha256": "5f38abfd75a621098cb2d6010110fcbcd361d0ed483f955462906e8d09e71314"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 337836,
+      "sha256": "ba3f4f3429b980907058932429f356b7f4b5e9386f0997486798e3686513a6fd"
+    },
+    {
+      "leg": "benzene_vdw",
+      "file": "dhdl.xvg.bz2",
+      "bytes": 330304,
+      "sha256": "274c3b3f72f309044a36350aff0f755ec97c23c8c385ad49ab2a2d69ba096b9d"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_00.xvg",
+      "bytes": 361769,
+      "sha256": "0d1028b128a40048cf960a34e983bbe2481689724d7f96098bbca606b7a69249"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_01.xvg",
+      "bytes": 363514,
+      "sha256": "21910e6f42599e7f4c8fb717689228a33d28b40c64a226e48d7ed1db35faeeaa"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_02.xvg",
+      "bytes": 364804,
+      "sha256": "7c9ee3c6744a6af9b99bd522f7b14060fa50a5d1e9202499a4632872cd3ace41"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_03.xvg",
+      "bytes": 365947,
+      "sha256": "f4f1047d16fc1a0411a33a07c9d495c61af18798ff28e916758afaffa5dd3613"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_04.xvg",
+      "bytes": 366935,
+      "sha256": "b6832a00b05799a8904e4751b7f84310f8b38f334feb968557b24ccfd3e2c70c"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_05.xvg",
+      "bytes": 367465,
+      "sha256": "0324561157bfe339b71734edb9b11f3ba6edfc93f4b55ce9c361bd1537cf9eab"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_06.xvg",
+      "bytes": 367609,
+      "sha256": "3b1808fd9a3fd8e8243702eaa068eeb3daa35c046cd96b9b88ff3e0173ba767c"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_07.xvg",
+      "bytes": 367573,
+      "sha256": "839eceafbd33f04b514f4e5fb7addc2c9dbb798c5579fb3ffb388416adc8444a"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_08.xvg",
+      "bytes": 368538,
+      "sha256": "8fc64a85fbf2167bec2232a43e4b22e719346edf967f9fc4d8e609f22135e62f"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_09.xvg",
+      "bytes": 368954,
+      "sha256": "64eb18758b853930d64ad3ca2b945dcdd04bb88fe81d70caa042b466b82c0d8a"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_10.xvg",
+      "bytes": 369243,
+      "sha256": "5a730f2b0019a6d87f8b5c0400d15636ff9a40f29e077966305f4776d5fff1aa"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_11.xvg",
+      "bytes": 368220,
+      "sha256": "429a00da301e04a323ed8b87a95afc1d2789cb54d2c3a1af727bab82ee602648"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_12.xvg",
+      "bytes": 369082,
+      "sha256": "2b8063bf10e4e9db542286ee1508aeed907139f79b72d23980238bc1887fc855"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_13.xvg",
+      "bytes": 370121,
+      "sha256": "f722d0a3be4b904f5d9de50bb4d8f3106001fa148d4f419098f853c34fca7da6"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_14.xvg",
+      "bytes": 370815,
+      "sha256": "3ba26aad864714b8e3f5ebb08bf64f405a1d50a6fa15002061efef88606e6e29"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_15.xvg",
+      "bytes": 371793,
+      "sha256": "f39436823de135d81d7dba8cf45750f0b55795dcaa1e8b193406b86072ae991d"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_16.xvg",
+      "bytes": 371937,
+      "sha256": "9b1846eb8803604b48627b90d0ad69176d01897278582ad5ec50e55197a0f172"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_17.xvg",
+      "bytes": 368588,
+      "sha256": "36da40e72dfea322c9817920ef4e283f4c3b2ba294d059d3d80ee851390438bf"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_18.xvg",
+      "bytes": 363416,
+      "sha256": "4a7b6eaa200c39c270b4f02a5a1c263fc8356a4fa0b312e59b0e17af653411dd"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_19.xvg",
+      "bytes": 360619,
+      "sha256": "01ebe0c204e41f131676f51a133548d79bc6000b439361a8bfcb892bf57d3fdb"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_20.xvg",
+      "bytes": 359551,
+      "sha256": "8f8dd0a0a7d10378de1b8e49ec9bd15c679fabd97913920731be677fde35cdd1"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_21.xvg",
+      "bytes": 359661,
+      "sha256": "5eeb8e6b2649eb66610762894b07ccab544ced0444f245a8191f6e1b720647b6"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_22.xvg",
+      "bytes": 360050,
+      "sha256": "38a2252dd1353a05e524696bd5d62ff9b1c7b5dd69dc46d32ed8bd04e108e2b8"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_23.xvg",
+      "bytes": 361482,
+      "sha256": "054681e0c5fa4cb30a470f0ee3c6278108247938cc00bc1e3578b32c31b7d2fb"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_24.xvg",
+      "bytes": 362367,
+      "sha256": "79f93ffd7c3e6d6de4c45351ca1644930a6bb7e6aa17288129505b9fa51ac16e"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_25.xvg",
+      "bytes": 364661,
+      "sha256": "6b99e33caddfcc5e83fe8bc2ccb33dedc3549b1867e940804399fe750f200c66"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_26.xvg",
+      "bytes": 368663,
+      "sha256": "5f52cc2d34e8a22313ca688e3e33dcef2c49b7d46dd5f3c21bff4ebff29f250c"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_27.xvg",
+      "bytes": 374789,
+      "sha256": "a153f831a5fc32015938b9fb5f45956c1c434b67e1733d9b85ecf3b089276d59"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_28.xvg",
+      "bytes": 386905,
+      "sha256": "cf530d64893fbc96f02fe70fd5a3f3dd80308838a8e8467fb9560562e7789e6b"
+    },
+    {
+      "leg": "lysozyme_complex",
+      "file": "dhdl_29.xvg",
+      "bytes": 393750,
+      "sha256": "aae3b2d21ab03ddc071979f5a7f73256d7289fb9c8067584036866441fb18990"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_00.xvg",
+      "bytes": 247138,
+      "sha256": "325493ed5ce00db469306f24146861e02aa1e01e8b57e4ba38ce33ea2d925794"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_01.xvg",
+      "bytes": 247950,
+      "sha256": "8e3aab8c783c69c0634916c96eb7b84a18baf3a666e4a16cab31299dcd46569c"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_02.xvg",
+      "bytes": 248888,
+      "sha256": "ec5624263ef67bacf8d741f73f333643aad97cf493656db24f4942b170ea575f"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_03.xvg",
+      "bytes": 250289,
+      "sha256": "ad5b3e1033fd8a959429c909098b0514c7809aa71bda469cb003791bd06fc6e8"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_04.xvg",
+      "bytes": 249851,
+      "sha256": "2eab92146bec82ffbf3120d8702711552a98d64af68f5f19fe98a5a28fe9b8fa"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_05.xvg",
+      "bytes": 251405,
+      "sha256": "ab36944bf4229bfc54c57d77b6676e5237159db621a3ff2644f343cf0152a3cf"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_06.xvg",
+      "bytes": 252582,
+      "sha256": "60652dac87bd3b022e2ca3192444823b7496b4b0667dca3cea54c4cb1c549454"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_07.xvg",
+      "bytes": 252675,
+      "sha256": "0d3beb5cbe5e4fee7a191b74e2bbdc5cbaae9cf529ad6960bf5e1b8a8d7e11b5"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_08.xvg",
+      "bytes": 252205,
+      "sha256": "3070f65bac02b9e1cbe2dbe4608c3a487b420c24c8e563dc6a928ebc5cece5ec"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_09.xvg",
+      "bytes": 250958,
+      "sha256": "7a3ebe43ef5dfffefef226eb0eb2ad4356526ecc94f3233322e5ae5339b9efd2"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_10.xvg",
+      "bytes": 250248,
+      "sha256": "45fc3ec277f6865116977b6d75f9a623fbe18d1fe1e07be700f736adb6fd3d73"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_11.xvg",
+      "bytes": 250538,
+      "sha256": "32a9b4a8caf64ed0cdf4feb8635e869ddc99c56f37413b5f5e1593c7fff3c9b0"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_12.xvg",
+      "bytes": 251977,
+      "sha256": "29883b61e1ceec15b4c6afa1415da83b6d1b06bffa24b6560e17b896815498fa"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_13.xvg",
+      "bytes": 253791,
+      "sha256": "4020a6728962272bddb3008ccc533d67b6fa93772e33e879b419b69b07a273d1"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_14.xvg",
+      "bytes": 257144,
+      "sha256": "8624e4e22ac0044c941e74de3c9d138972fd3feadef6f49b41c7e40ff16cc0a5"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_15.xvg",
+      "bytes": 260035,
+      "sha256": "a1cbde17119c6e6d85db5266647d609b4315c758e23c59b30d0e9fb05b6a99cd"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_16.xvg",
+      "bytes": 261861,
+      "sha256": "6db1fcbe4dd5831f00973993c6a80ecde0ff69af98201be6fb2b1f646a32d919"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_17.xvg",
+      "bytes": 261838,
+      "sha256": "f38cd6ec134595a44241b32bb13d4db951c15a5723a7b2ed0e5d66840bf9adac"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_18.xvg",
+      "bytes": 261903,
+      "sha256": "604ec824ee2c51b5d856485d9825fb9d732dfe014e3eb2fdc8f53b639b0dc06d"
+    },
+    {
+      "leg": "lysozyme_ligand",
+      "file": "dhdl_19.xvg",
+      "bytes": 256075,
+      "sha256": "f4038e21e90a77b47019c07975b1f6e1616f2cc92f787ca5f97bfb609e967065"
+    }
+  ],
+  "dataset_descriptions": {
+    "benzene": "Gromacs: Benzene in water\n=========================\n\nBenzene in water, alchemically turned into benzene in vacuum separated from water\n\nNotes\n-----\nData Set Characteristics:\n    :Number of Legs: 2 (Coulomb, VDW)\n    :Number of Windows: 5 for Coulomb, 16 for VDW\n    :Length of Windows: 40ns\n    :System Size: 1668 atoms\n    :Temperature: 300 K\n    :Pressure: 1 bar\n    :Alchemical Pathway: vdw + coul --> vdw --> vacuum\n    :Experimental Hydration Free Energy: -0.90 +- 0.2 kcal/mol\n    :Missing Values: None\n    :Energy unit: kJ/mol\n    :Time unit: ps\t\t   \n    :Creator: \\I. Kenney\n    :Donor: Ian Kenney (ian.kenney@asu.edu)\n    :Date: March 2017\n    :License: `CC0\n\t      <https://creativecommons.org/publicdomain/zero/1.0/>`_\n\t      Public Domain Dedication       \n\nThis dataset was generated using `MDPOW <https://github.com/Becksteinlab/MDPOW>`_, with\nthe `Gromacs <http://www.gromacs.org/>`_ molecular dynamics engine. \n\nExperimental value sourced from [Mobley2013]_.\n\n.. [Mobley2013] Mobley, David L. (2013). Experimental and Calculated Small \n    Molecule Hydration Free Energies. UC Irvine: Department of Pharmaceutical \n    Sciences, UCI. Retrieved from: http://escholarship.org/uc/item/6sd403pz\n",
+    "ABFE": "Gromacs: n-phenylglycinonitrile in T4 lysozyme\n==============================================\n\nObtain the absolute binding free energy of the n-phenylglycinonitrile\nfor T4 lysozyme by alchemically turning n-phenylglycinonitrile in T4 lysozyme\nand water into vacuum.\n\nNotes\n-----\nData Set Characteristics:\n    :Number of Legs: 2 (Restraint, Coulomb, VDW for protein;\n        Coulomb, VDW for water)\n    :Number of Windows: 11 for Restraint, 5 for Coulomb, 16 for VDW\n    :Length of Windows: 1ns for protein and 5ns for water\n    :System Size: 33005 atoms for protein and 2103 atoms for water\n    :Temperature: 300 K\n    :Pressure: 1 bar\n    :Alchemical Pathway: vdw + coul --> restraint + vdw + coul -->\n        restraint + vdw --> restraint + vacuum\n    :Reference Hydration Free Energy in protein: -21.721  +-  0.089 kcal/mol\n    :Reference Hydration Free Energy in water: -7.679  +-  0.080 kcal/mol\n    :Missing Values: None\n    :Energy unit: kJ/mol\n    :Time unit: ps\n    :Creator: \\Z. Wu\n    :Donor: Zhiyi Wu (zhiyi.wu@bioch.ox.ac.uk)\n    :Date: March 2021\n    :License: `CC0\n\t      <https://creativecommons.org/publicdomain/zero/1.0/>`_\n\t      Public Domain Dedication\n\nThis dataset was generated using\n`tutorial <http://www.alchemistry.org/wiki/Absolute_Binding_Free_Energy_-_Gromacs_2016>`_\n, with the `Gromacs <http://www.gromacs.org/>`_ molecular dynamics engine.\n\nData sourced from [Boyce2009]_.\n\n.. [Boyce2009] Boyce, S.E., Mobley, D.L., Rocklin, G.J., Graves, A.P., Dill,\n    K.A., Shoichet, B.K. (2009) Predicting Ligand Binding Affinity with\n    Alchemical Free Energy Methods in a Polar Model Binding Site. J. Mol. Biol.\n    394, 747\u20137636\n"
+  },
+  "T_K": 300.0,
+  "RT_kcalmol": 0.596161277592249,
+  "initial_trim_fraction": 0.1,
+  "max_retained_frames_per_window": 800,
+  "fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "software": {
+    "alchemtest": "1.0.0",
+    "alchemlyb": "2.5.0",
+    "pymbar": "4.0.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0"
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "convention": "reverse legs = - environment-to-vacuum estimates; uncorrected cycle is not standard binding free energy"
+}

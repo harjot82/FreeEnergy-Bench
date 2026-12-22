@@ -1,0 +1,85 @@
+estimator,fraction,direction,quantity,value_kcalmol,statistical_SE_kcalmol,reference_kcalmol,reference_SE_kcalmol,reference_type,absolute_reference_error
+BAR,0.25,forward,benzene_hydration,0.05565736990636605,0.10260216935915285,-0.9,0.2,experimental hydration,0.9556573699063661
+BAR,0.25,forward,lysozyme_complex_reverse,-20.782601884461744,0.2515050214215216,-21.721,0.089,published computational leg reference,0.9383981155382557
+BAR,0.25,forward,lysozyme_ligand_reverse,-7.672829402304075,0.1701474102575816,-7.679,0.08,published computational leg reference,0.00617059769592565
+BAR,0.25,forward,lysozyme_uncorrected_cycle,-13.10977248215767,0.30365262557337097,,,no reference; missing restraint correction,
+BAR,0.25,reverse,benzene_hydration,-0.13001505324653118,0.10168769054108737,-0.9,0.2,experimental hydration,0.7699849467534688
+BAR,0.25,reverse,lysozyme_complex_reverse,-21.573317656674426,0.2488740618485577,-21.721,0.089,published computational leg reference,0.14768234332557384
+BAR,0.25,reverse,lysozyme_ligand_reverse,-7.813360126884913,0.17070642049188375,-7.679,0.08,published computational leg reference,0.1343601268849124
+BAR,0.25,reverse,lysozyme_uncorrected_cycle,-13.759957529789514,0.3017929433538027,,,no reference; missing restraint correction,
+BAR,0.5,forward,benzene_hydration,-0.008874725108908077,0.07212703634036666,-0.9,0.2,experimental hydration,0.891125274891092
+BAR,0.5,forward,lysozyme_complex_reverse,-21.247897562733097,0.1745827131392839,-21.721,0.089,published computational leg reference,0.4731024372669026
+BAR,0.5,forward,lysozyme_ligand_reverse,-7.790459562392886,0.12142941166443626,-7.679,0.08,published computational leg reference,0.11145956239288601
+BAR,0.5,forward,lysozyme_uncorrected_cycle,-13.457438000340211,0.21265988278056727,,,no reference; missing restraint correction,
+BAR,0.5,reverse,benzene_hydration,-0.15173244319274537,0.07134435379533798,-0.9,0.2,experimental hydration,0.7482675568072547
+BAR,0.5,reverse,lysozyme_complex_reverse,-21.53815137945258,0.17841304493279125,-21.721,0.089,published computational leg reference,0.18284862054742135
+BAR,0.5,reverse,lysozyme_ligand_reverse,-7.801660091668733,0.12129768820465334,-7.679,0.08,published computational leg reference,0.12266009166873282
+BAR,0.5,reverse,lysozyme_uncorrected_cycle,-13.736491287783846,0.21574138167255602,,,no reference; missing restraint correction,
+BAR,0.75,forward,benzene_hydration,-0.06356890791740533,0.05852381910097714,-0.9,0.2,experimental hydration,0.8364310920825947
+BAR,0.75,forward,lysozyme_complex_reverse,-21.31869553953879,0.1441044029089821,-21.721,0.089,published computational leg reference,0.4023044604612096
+BAR,0.75,forward,lysozyme_ligand_reverse,-7.789498634296275,0.09920736360477157,-7.679,0.08,published computational leg reference,0.11049863429627482
+BAR,0.75,forward,lysozyme_uncorrected_cycle,-13.529196905242515,0.17495193606006082,,,no reference; missing restraint correction,
+BAR,0.75,reverse,benzene_hydration,-0.12594506200125744,0.058349376363295506,-0.9,0.2,experimental hydration,0.7740549379987426
+BAR,0.75,reverse,lysozyme_complex_reverse,-21.589442156390884,0.14368398380362907,-21.721,0.089,published computational leg reference,0.13155784360911582
+BAR,0.75,reverse,lysozyme_ligand_reverse,-7.8422553456509165,0.09933708081358544,-7.679,0.08,published computational leg reference,0.16325534565091626
+BAR,0.75,reverse,lysozyme_uncorrected_cycle,-13.747186810739969,0.17467954323917367,,,no reference; missing restraint correction,
+BAR,1.0,forward,benzene_hydration,-0.08089315568639432,0.05073839760753726,-0.9,0.2,experimental hydration,0.8191068443136057
+BAR,1.0,forward,lysozyme_complex_reverse,-21.391452179273582,0.12543227993288972,-21.721,0.089,published computational leg reference,0.3295478207264182
+BAR,1.0,forward,lysozyme_ligand_reverse,-7.795654976704759,0.08590826712847278,-7.679,0.08,published computational leg reference,0.11665497670475844
+BAR,1.0,forward,lysozyme_uncorrected_cycle,-13.595797202568823,0.15203120472514794,,,no reference; missing restraint correction,
+MBAR,0.25,forward,benzene_hydration,-0.0061897426789554455,0.1328673694131076,-0.9,0.2,experimental hydration,0.8938102573210446
+MBAR,0.25,forward,lysozyme_complex_reverse,-20.95119923348518,0.28242974306002155,-21.721,0.089,published computational leg reference,0.7698007665148197
+MBAR,0.25,forward,lysozyme_ligand_reverse,-7.63740100258324,0.21696341432780256,-7.679,0.08,published computational leg reference,0.04159899741676032
+MBAR,0.25,forward,lysozyme_uncorrected_cycle,-13.313798230901941,0.35614559230984105,,,no reference; missing restraint correction,
+MBAR,0.25,reverse,benzene_hydration,-0.15852346795879635,0.1320534059415169,-0.9,0.2,experimental hydration,0.7414765320412037
+MBAR,0.25,reverse,lysozyme_complex_reverse,-21.753840424384812,0.28091020949623946,-21.721,0.089,published computational leg reference,0.03284042438481194
+MBAR,0.25,reverse,lysozyme_ligand_reverse,-7.710384003795887,0.2163326883154088,-7.679,0.08,published computational leg reference,0.03138400379588635
+MBAR,0.25,reverse,lysozyme_uncorrected_cycle,-14.043456420588925,0.3545565932724887,,,no reference; missing restraint correction,
+MBAR,0.5,forward,benzene_hydration,-0.02805602279782282,0.09384470533361393,-0.9,0.2,experimental hydration,0.8719439772021772
+MBAR,0.5,forward,lysozyme_complex_reverse,-21.367428936725915,0.20069860239781634,-21.721,0.089,published computational leg reference,0.35357106327408516
+MBAR,0.5,forward,lysozyme_ligand_reverse,-7.803839563390539,0.15376038636007186,-7.679,0.08,published computational leg reference,0.12483956339053837
+MBAR,0.5,forward,lysozyme_uncorrected_cycle,-13.563589373335375,0.25282837146577386,,,no reference; missing restraint correction,
+MBAR,0.5,reverse,benzene_hydration,-0.15242291884778236,0.09318951328333827,-0.9,0.2,experimental hydration,0.7475770811522177
+MBAR,0.5,reverse,lysozyme_complex_reverse,-21.919558132740526,0.20105782334928757,-21.721,0.089,published computational leg reference,0.19855813274052636
+MBAR,0.5,reverse,lysozyme_ligand_reverse,-7.722342763164947,0.1531192679073596,-7.679,0.08,published computational leg reference,0.04334276316494634
+MBAR,0.5,reverse,lysozyme_uncorrected_cycle,-14.19721536957558,0.25272466942196026,,,no reference; missing restraint correction,
+MBAR,0.75,forward,benzene_hydration,-0.06775090222990943,0.07639446181279906,-0.9,0.2,experimental hydration,0.8322490977700906
+MBAR,0.75,forward,lysozyme_complex_reverse,-21.585118379341885,0.16463284642795578,-21.721,0.089,published computational leg reference,0.1358816206581146
+MBAR,0.75,forward,lysozyme_ligand_reverse,-7.7811483263168855,0.12539001160057864,-7.679,0.08,published computational leg reference,0.1021483263168852
+MBAR,0.75,forward,lysozyme_uncorrected_cycle,-13.803970053025001,0.20694595703266136,,,no reference; missing restraint correction,
+MBAR,0.75,reverse,benzene_hydration,-0.11842352509937282,0.07624114556574062,-0.9,0.2,experimental hydration,0.7815764749006272
+MBAR,0.75,reverse,lysozyme_complex_reverse,-21.885404976662986,0.164262742879359,-21.721,0.089,published computational leg reference,0.16440497666298626
+MBAR,0.75,reverse,lysozyme_ligand_reverse,-7.807413963948545,0.12527488781747606,-7.679,0.08,published computational leg reference,0.1284139639485451
+MBAR,0.75,reverse,lysozyme_uncorrected_cycle,-14.077991012714442,0.20658181482388913,,,no reference; missing restraint correction,
+MBAR,1.0,forward,benzene_hydration,-0.09081613371285746,0.0661256118893422,-0.9,0.2,experimental hydration,0.8091838662871426
+MBAR,1.0,forward,lysozyme_complex_reverse,-21.646393765580882,0.14244780223369377,-21.721,0.089,published computational leg reference,0.07460623441911807
+MBAR,1.0,forward,lysozyme_ligand_reverse,-7.762816004843186,0.10857331752626341,-7.679,0.08,published computational leg reference,0.08381600484318597
+MBAR,1.0,forward,lysozyme_uncorrected_cycle,-13.883577760737696,0.17910762585626652,,,no reference; missing restraint correction,
+TI,0.25,forward,benzene_hydration,0.03498261242901557,0.14427085075180715,-0.9,0.2,experimental hydration,0.9349826124290156
+TI,0.25,forward,lysozyme_complex_reverse,-20.741709344137785,0.3724457366237282,-21.721,0.089,published computational leg reference,0.979290655862215
+TI,0.25,forward,lysozyme_ligand_reverse,-7.776729251598772,0.22915133657861747,-7.679,0.08,published computational leg reference,0.09772925159877133
+TI,0.25,forward,lysozyme_uncorrected_cycle,-12.964980092539014,0.4372941364630429,,,no reference; missing restraint correction,
+TI,0.25,reverse,benzene_hydration,-0.11064964558519663,0.14331934515699504,-0.9,0.2,experimental hydration,0.7893503544148034
+TI,0.25,reverse,lysozyme_complex_reverse,-21.580690099085253,0.38719231112574076,-21.721,0.089,published computational leg reference,0.1403099009147475
+TI,0.25,reverse,lysozyme_ligand_reverse,-7.959606449056472,0.2336892053326504,-7.679,0.08,published computational leg reference,0.2806064490564717
+TI,0.25,reverse,lysozyme_uncorrected_cycle,-13.62108365002878,0.4522483062255713,,,no reference; missing restraint correction,
+TI,0.5,forward,benzene_hydration,-0.0031892890134268548,0.10166887839104849,-0.9,0.2,experimental hydration,0.8968107109865732
+TI,0.5,forward,lysozyme_complex_reverse,-21.283748132688146,0.25628682238697115,-21.721,0.089,published computational leg reference,0.43725186731185417
+TI,0.5,forward,lysozyme_ligand_reverse,-7.870223812816746,0.16454330300617132,-7.679,0.08,published computational leg reference,0.1912238128167454
+TI,0.5,forward,lysozyme_uncorrected_cycle,-13.4135243198714,0.3045610511759368,,,no reference; missing restraint correction,
+TI,0.5,reverse,benzene_hydration,-0.15761164170406716,0.09973613416478748,-0.9,0.2,experimental hydration,0.7423883582959329
+TI,0.5,reverse,lysozyme_complex_reverse,-21.506356691482758,0.2724384410961898,-21.721,0.089,published computational leg reference,0.21464330851724256
+TI,0.5,reverse,lysozyme_ligand_reverse,-7.919972934606424,0.16490578274000087,-7.679,0.08,published computational leg reference,0.24097293460642355
+TI,0.5,reverse,lysozyme_uncorrected_cycle,-13.586383756876334,0.31845976412729826,,,no reference; missing restraint correction,
+TI,0.75,forward,benzene_hydration,-0.07031740528326313,0.08205259475790438,-0.9,0.2,experimental hydration,0.8296825947167369
+TI,0.75,forward,lysozyme_complex_reverse,-21.30126042360394,0.21250170518021647,-21.721,0.089,published computational leg reference,0.4197395763960614
+TI,0.75,forward,lysozyme_ligand_reverse,-7.873533050460939,0.13428925760340304,-7.679,0.08,published computational leg reference,0.19453305046093838
+TI,0.75,forward,lysozyme_uncorrected_cycle,-13.427727373143,0.2513773645580938,,,no reference; missing restraint correction,
+TI,0.75,reverse,benzene_hydration,-0.11886149128800083,0.08190122459722092,-0.9,0.2,experimental hydration,0.7811385087119992
+TI,0.75,reverse,lysozyme_complex_reverse,-21.605304942013127,0.21565979835790092,-21.721,0.089,published computational leg reference,0.11569505798687274
+TI,0.75,reverse,lysozyme_ligand_reverse,-7.9379040435565065,0.1351803820520842,-7.679,0.08,published computational leg reference,0.2589040435565062
+TI,0.75,reverse,lysozyme_uncorrected_cycle,-13.66740089845662,0.25452482063546955,,,no reference; missing restraint correction,
+TI,1.0,forward,benzene_hydration,-0.08040046535874668,0.07121068905976986,-0.9,0.2,experimental hydration,0.8195995346412533
+TI,1.0,forward,lysozyme_complex_reverse,-21.384804997784325,0.18781996254848513,-21.721,0.089,published computational leg reference,0.3361950022156748
+TI,1.0,forward,lysozyme_ligand_reverse,-7.89293360043552,0.1165586127617206,-7.679,0.08,published computational leg reference,0.2139336004355199
+TI,1.0,forward,lysozyme_uncorrected_cycle,-13.491871397348806,0.22104806839384752,,,no reference; missing restraint correction,
