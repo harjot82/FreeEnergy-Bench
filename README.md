@@ -72,4 +72,4 @@ Two public benchmark systems, no de novo MD or FEP execution; no replicate traje
 - Boyce et al., J. Mol. Biol. (2009), 394, 747–763 (as cited in the dataset documentation).
 - Dickson & Roussey, J. Chem. Phys. (2020), DOI 10.1063/5.0020600; context for MSU interest in free-energy methods, not used to generate these results.
 
-Original code MIT. AI-assisted implementation for author review and execution.
+The project code is released under the MIT License. AI tools assisted in code development. The notebook was executed by the author using publicly available benchmark datasets.
